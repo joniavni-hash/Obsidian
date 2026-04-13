@@ -1,0 +1,7 @@
+# Obsidian workspace and cache (device-specific, not needed in git)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/obsidian-git/
+.obsidian/cache
+.trash/
+.DS_Store
